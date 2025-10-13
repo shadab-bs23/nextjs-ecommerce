@@ -11,4 +11,4 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "daily" # values can be daily, weekly or monthly
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 1 # limit the number of open pull requests
